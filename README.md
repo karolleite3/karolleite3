@@ -25,19 +25,6 @@
 - **Architecture:** Clean Architecture, Microservices
 - **Databases:** MySQL, PostgreSQL, MongoDB
 - **Tools:** Git, Maven, Docker
-
----
-
-## 🌟 Featured Projects
-
-### 🔹 API REST com Spring Boot
-> Backend API com boas práticas, validações e arquitetura limpa
-
-### 🔹 Sistema de Microserviços
-> Comunicação entre serviços, escalabilidade e organização
-
-*(Adicione aqui links dos seus repositórios depois 👀)*
-
 ---
 
 ## 📈 GitHub Stats
