@@ -27,14 +27,6 @@
 - **Tools:** Git, Maven, Docker
 ---
 
-## 📈 GitHub Stats
-
-![Karoline's GitHub stats](https://github-readme-stats.vercel.app/api?username=karolleite3&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=karolleite3&layout=compact)
-
----
-
 ## 📫 Contact
 - LinkedIn: https://www.linkedin.com/in/karoline-nascimento-leite-419b4a147/
 
